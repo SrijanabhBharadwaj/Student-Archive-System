@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Student Portal</title>
+    <style>
+        :root {
+            --bg-dark: #10102c;
+            --primary-blue: #1a1a3d;
+            --secondary-blue: #1f1f4b;
+            --accent-blue: #4a4aff;
+            --light-gray: #b0b0c0;
+            --white-text: #ffffff;
+            --border-color: #3a3a6a;
+            --shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .register-card {
+            width: 100%;
+            max-width: 450px;
+            background-color: var(--primary-blue);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            padding: 40px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .register-card h1 {
+            color: var(--white-text);
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .register-card > p {
+            color: var(--light-gray);
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 16px;
+            box-sizing: border-box;
+            background-color: var(--secondary-blue);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--white-text);
+            font-size: 1rem;
+        }
+        
+        .register-btn {
+            width: 100%;
+            padding: 16px;
+            background-color: var(--accent-blue);
+            border: none;
+            border-radius: 8px;
+            color: var(--white-text);
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .register-btn:hover {
+            background-color: #3a3ad5;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 25px;
+            color: var(--light-gray);
+        }
+
+        .login-link a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 500px) {
+            .register-card {
+                padding: 40px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="register-card">
+        <h1>Create an Account</h1>
+        <p>Join the Student Academic Archive System</p>
+        
+        <form method="post">
+            <div class="input-group">
+                <input type="text" name="name" placeholder="Full Name" required />
+            </div>
+            <div class="input-group">
+                <input type="email" name="email" placeholder="Email Address" required />
+            </div>
+            <div class="input-group">
+                <input type="password" name="password" placeholder="Password" required />
+            </div>
+            <button type="submit" class="register-btn">Register</button>
+        </form>
+        <p class="login-link">Already have an account? <a href="/login">Login here</a></p>
+    </div>
+
+</body>
+</html>
